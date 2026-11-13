@@ -46,3 +46,7 @@ Thumbs.db
 
 # PID files
 *.pid
+
+# Sensitive Gmail data
+database/gmail_tokens.json
+database/scanned_message_ids.txt

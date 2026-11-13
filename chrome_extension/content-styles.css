@@ -1,0 +1,84 @@
+/**
+ * SentinelAI Warning Banner Styles
+ */
+
+.sentinel-threat-banner {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 2147483647 !important;
+  background: linear-gradient(135deg, #1a0505 0%, #3d0a0a 100%) !important;
+  border-bottom: 3px solid #ef4444 !important;
+  color: #ffffff !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6) !important;
+  animation: sentinelSlideDown 0.3s ease-out !important;
+}
+
+@keyframes sentinelSlideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.sentinel-banner-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sentinel-banner-icon {
+  font-size: 26px;
+  color: #ef4444;
+  line-height: 1;
+}
+
+.sentinel-banner-text {
+  flex: 1;
+}
+
+.sentinel-banner-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ef4444;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.sentinel-banner-desc {
+  font-size: 12px;
+  color: #fca5a5;
+  margin-bottom: 4px;
+}
+
+.sentinel-banner-reasons {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 11px;
+  color: #fecaca;
+  line-height: 1.4;
+}
+
+.sentinel-banner-btn {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sentinel-banner-btn:hover {
+  background: #dc2626;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SentinelAI Threat Inspector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <div class="logo">
+        <svg class="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span class="logo-title">SentinelAI</span>
+      </div>
+      <span id="backend-status" class="status-dot disconnected" title="Backend Status"></span>
+    </header>
+
+    <main class="content">
+      <div class="site-card">
+        <div class="domain-row">
+          <span class="domain-label">Domain:</span>
+          <span id="site-domain" class="domain-value">Loading...</span>
+        </div>
+        <div class="url-text" id="site-url"></div>
+
+        <div class="risk-meter">
+          <div class="risk-header">
+            <span class="risk-label">Risk Evaluation</span>
+            <span id="risk-badge" class="badge badge-low">LOW RISK</span>
+          </div>
+          <div class="score-display">
+            <span id="risk-score" class="score-num">--</span>
+            <span class="score-max">/100</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reasons-card">
+        <h3 class="card-title">Threat Indicators</h3>
+        <ul id="reasons-list" class="reasons-list">
+          <li class="empty-reasons">Scanning active tab...</li>
+        </ul>
+      </div>
+
+      <button id="rescan-btn" class="btn btn-primary">
+        Re-Scan Current Page
+      </button>
+    </main>
+
+    <footer class="footer">
+      <span>Intelligent Threat Detection</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

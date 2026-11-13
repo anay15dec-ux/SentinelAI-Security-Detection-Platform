@@ -1,0 +1,25 @@
+text,label
+"Dear customer, your bank account has been locked due to suspicious activity. Click here to verify your credentials immediately: http://bank-secure-update.com/login",phishing
+"Urgent security notice: unauthorized login attempt detected from IP 192.168.1.5. Confirm your password now to avoid permanent suspension.",phishing
+"PayPal notification: Your payment of $499.00 to CryptoExchange was approved. If you did not make this purchase, call support or click here to dispute.",phishing
+"Apple ID alert: Your cloud account was accessed by a new device in Russia. Please re-authenticate your credentials.",phishing
+"IRS tax refund of $1,250 is waiting for your submission. Submit your SSN and bank details to claim before the deadline.",phishing
+"Microsoft 365 security notice: Your mailbox password expires today. Keep the same password by clicking the link below.",phishing
+"Amazon order confirmation: iPhone 15 Pro Max order #849204. If you did not authorize this order, cancel it here.",phishing
+"Netflix billing update: We were unable to process your monthly payment. Update your credit card details to restore streaming.",phishing
+"Congratulations! You have been selected as the lucky winner of our $1,000,000 lottery cash prize! Send your address to claim.",spam
+"Exclusive weight loss pill guarantees 20 pounds loss in two weeks! No exercise required. Order now for 50% discount.",spam
+"Guaranteed high yield crypto investment. Earn 25% daily interest on your Bitcoin deposits. Zero risk guaranteed.",spam
+"Refinance your home mortgage today at historic low interest rates. Instant online approval with no credit check.",spam
+"Hot singles in your area want to chat with you right now! Click to browse verified profiles for free.",spam
+"Low cost car insurance quotes available online. Compare rates and save hundreds today.",spam
+"Clearance sale on luxury designer watches. Authentic Swiss watches up to 80% off retail prices today only.",spam
+"Hi team, please find attached the meeting minutes and action items from our Monday sync. Let me know if anything was missed.",legitimate
+"Can we reschedule our project review to Thursday 2 PM? I have a conflict with the department seminar.",legitimate
+"Here is the updated draft of the research paper on neural network architectures for your review and feedback.",legitimate
+"The quarterly engineering budget report has been shared on our internal company drive for team leads to review.",legitimate
+"Thanks for sending over the code review comments. I have pushed the fixes to the feature branch for testing.",legitimate
+"Don't forget to submit your timesheets by 5 PM this Friday so payroll processing can proceed on schedule.",legitimate
+"The server maintenance window is scheduled for Saturday between 1 AM and 3 AM UTC. No major downtime expected.",legitimate
+"Please review the attached pull request for the database indexing optimization when you have some time.",legitimate
+"Our lab lunch is scheduled for next Wednesday at noon. Please RSVP by Monday so we can make reservations.",legitimate
